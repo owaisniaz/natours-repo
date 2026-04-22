@@ -1,0 +1,53 @@
+object.getOwnPropertyDescriptors("")
+
+🧠 Enumerable vs Non-Enumerable (Simple Meaning)
+✅ Enumerable
+
+👉 Properties that are visible when you loop or spread an object
+
+❌ Non-enumerable
+
+👉 Properties that exist but stay hidden in loops/spread
+
+=================================================================
+const obj = {};
+
+Object.defineProperty(obj, "hidden", {
+  value: 42,
+  enumerable: false,
+});
+
+========================
+pm.environment.set("jwt",pm.response.json().token)
+
+========================
+JSON web token should be store in a secure http only cookie
+but er are sending the token as simple json response
+
+cookie
+cookie is just small piece of a text that server can send  to clients Then when the clients receives the cookie
+then it automatically stores it and automaticcaly sends it back
+along with all future request with same server where it came from
+cliet delete the cokkies after it expires
+
+PARENT REFERENCING
+
+parent doesn't about their children children
+
+===== Factory Function ==========
+
+A function that returns another function
+
+
+
+=== we create indexes on the specific field ===
+without index mongo has to look in each doc one by one
+but the index on the field which we querying for this process much more efficient
+// it is not enough to remove the index from the code it should remove from the db as well
+
+
+mailsac is the beautiful website for cat ching email that ends with sac.com
+
+===== stripe ====
+published key used in frontend 
+secret key used in backend
