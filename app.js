@@ -9,6 +9,7 @@ const rateLimit = require("express-rate-limit");
 const helmet = require("helmet");
 const mongoSanitize = require('@exortek/express-mongo-sanitize');
 const xss = require("xss-clean");
+const compression = require("compression");
 const hpp = require("hpp"); //http parameter pollution
 require("./models/tourModel");    // ✅ registers "Tour"
 require("./models/userModel");    // ✅ registers "User"
@@ -43,6 +44,7 @@ app.use("/", (req, res, next) => {
   // console.log("REQ.HEADERS", req.headers);
   next();
 });
+app.use(compression());
 app.use(express.urlencoded({ extended: true }));
 
 // Put it after body parser but before your routes
